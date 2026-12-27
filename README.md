@@ -3,7 +3,7 @@
 Project template for [MOP (My Opinion)](https://www.drupal.org/project/mop), a citizen participation platform built as a Drupal 12 install profile.
 
 ```
-composer create-project myopinion/mop-project mysite
+composer create-project mop-platform/mop-project mysite
 ```
 
 Then point a web server at `mysite/web`, open the site in a browser and choose MOP in the installer.

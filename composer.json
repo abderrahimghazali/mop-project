@@ -1,5 +1,5 @@
 {
-    "name": "myopinion/mop-project",
+    "name": "mop-platform/mop-project",
     "description": "Project template for a MOP site, the citizen participation platform built on Drupal.",
     "type": "project",
     "license": "GPL-2.0-or-later",
@@ -19,7 +19,7 @@
         "drupal/core-recipe-unpack": "^12.0",
         "drupal/core-recommended": "^12.0",
         "drupal/field_group": "^5.0@beta",
-        "myopinion/myopinion": "^4.1.1"
+        "mop-platform/mop": "^4.1.4"
     },
     "conflict": {
         "drupal/drupal": "*"
